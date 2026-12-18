@@ -1,0 +1,6 @@
+{
+  "name": "One Piece Journey",
+  "description": "همراه شخصی وان‌پیس، تقویم شمسی هوشمند، نقشه گرند لاین، صفحه وانتدها و دانشنامه آفلاین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
